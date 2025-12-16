@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Smooch+Sans:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+}
+
+#nav1{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+}
+#logo{
+    display: flex;
+    gap: 1px;
+}
+.gola{
+    background-color: black;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+#r_text{
+    display: flex;
+    gap: 28px;
+}
+#r_text h3{
+    font-size: 16px;
+    font-weight: 600;
+}
+#r_text span{
+    color: rgb(126, 126, 126);
+}
+
+#nav2{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 40px;
+    gap: 55px;
+    padding: 0px 40px;
+}
+#nav2 h3{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+#content{
+    width: 100%;
+    height: calc(100% - 110px);
+}
+#mid_part{
+    display: flex;
+    overflow-x: auto;
+    height: 45%;
+    width: 100%;
+}
+#mid_part::-webkit-scrollbar{
+    background-color: transparent;
+    height: 8px;
+}
+#mid_part::-webkit-scrollbar-thumb{
+    border-radius: 1px;
+    background-color: orange;
+    
+}
+.big_elm{
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+}
+.big_elm h3{
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 130px;
+    font-weight: 400;
+}
+
+#bottom{
+    height: 55%;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+
+}
+#bottom::-webkit-scrollbar{
+    display: none;
+}
+
+#bottom img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
